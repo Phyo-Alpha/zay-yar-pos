@@ -2,13 +2,13 @@
 (function () {
     'use strict';
 
-    console.log('🖨️ Hold Order Print Button - Initializing...');
+    // console.log('🖨️ Hold Order Print Button - Initializing...');
 
     function addPrintButtonsToHoldOrders() {
         const holdOrders = document.querySelectorAll('.postabContainer.hold-sale .hold-section .order-display');
 
         if (holdOrders.length === 0) {
-            console.log('⏳ No hold orders found yet...');
+            // console.log('⏳ No hold orders found yet...');
             return;
         }
 
@@ -16,7 +16,7 @@
             const actionDiv = orderCard.querySelector('.order-display-action');
 
             if (!actionDiv) {
-                console.log('❌ No action div found');
+                console.error('❌ No action div found');
                 return;
             }
 
@@ -50,7 +50,7 @@
                 actionDiv.appendChild(printButton);
             }
 
-            console.log('✅ Print button added to order card');
+            // console.log('✅ Print button added to order card');
         });
     }
 
@@ -336,7 +336,7 @@
         const savedCart = localStorage.getItem('pos_cart_items');
 
         if (!savedCart) {
-            console.log('⚠️ No cart data found in localStorage');
+            console.error('⚠️ No cart data found in localStorage');
             return;
         }
 
@@ -344,7 +344,7 @@
             const cartItems = JSON.parse(savedCart);
 
             if (cartItems.length === 0) {
-                console.log('⚠️ Cart is empty');
+                console.error('⚠️ Cart is empty');
                 return;
             }
 
@@ -560,7 +560,7 @@
             }
         });
 
-        console.log('👀 Watching for Order Note input changes');
+        // console.log('👀 Watching for Order Note input changes');
     }
 
     function watchOrderNoteButton() {
@@ -581,7 +581,7 @@
     function saveCashierName() {
         const cashierName = document.querySelector('.menu-cashier ul li').innerText
         localStorage.setItem('pos_cashier_name', cashierName);
-        console.log('💾 Cashier name saved to localStorage:', cashierName);
+        // console.log('💾 Cashier name saved to localStorage:', cashierName);
 
     }
 
@@ -610,7 +610,7 @@
                 mutation.removedNodes.forEach(node => {
                     if (node.nodeType === Node.ELEMENT_NODE) {
                         if (node.tagName === 'LI') {
-                            console.log('🛒 Cart changed - Item removed');
+                            // console.log('🛒 Cart changed - Item removed');
                             shouldSave = true;
                         }
                     }
@@ -631,6 +631,83 @@
         saveCartToLocalStorage();
     }
 
+    function setDefaultDateRange() {
+        // Check if we're on the reports page
+        const currentPath = window.location.pathname;
+        if (!currentPath.includes('/pos/reports')) {
+            console.log('⏭️ Not on reports page, skipping date range setup');
+            return;
+        }
+
+        // Wait for date picker to be available
+        const datePickerToggle = document.querySelector('.rs-picker-toggle');
+
+        if (!datePickerToggle) {
+            console.log('⏳ Date picker not found yet...');
+            return;
+        }
+
+        console.log('📅 Setting date range to today on reports page...');
+
+        try {
+            // Click the date picker to open it
+            datePickerToggle.click();
+
+            // Wait for the picker to open
+            setTimeout(function () {
+                const todayButton = document.querySelector('body > div.rs-anim-fade.rs-anim-in.placement-bottom-start.rs-picker-daterange-menu.rs-picker-menu > div > div > div > div.rs-picker-toolbar.rs-stack > div:nth-child(1) > div > div:nth-child(1) > button');
+                if (todayButton) {
+                    console.log('✅ Clicked "Today" preset button');
+                    todayButton.click();
+                } else {
+                    console.error('❌ "Today" preset button not found');
+                }
+                setTimeout(function () {
+                    const filterButton = document.querySelector('.wkreport-filter-btn');
+                    if (filterButton) {
+                        filterButton.click();
+                    }
+                }, 500);
+            }, 300);
+
+        } catch (e) {
+            console.error('❌ Error setting date range:', e);
+        }
+    }
+
+    function watchForRouteChanges() {
+        let lastPath = window.location.pathname;
+
+        // Check for route changes periodically
+        setInterval(function () {
+            const currentPath = window.location.pathname;
+
+            if (currentPath !== lastPath) {
+                console.log('🔄 Route changed from', lastPath, 'to', currentPath);
+                lastPath = currentPath;
+
+                // If we navigated to reports page, set date range
+                if (currentPath.includes('/pos/reports')) {
+                    console.log('📊 Navigated to reports page');
+                    setTimeout(setDefaultDateRange, 1000);
+                    setTimeout(setDefaultDateRange, 2000);
+                }
+            }
+        }, 500);
+
+        // Also listen for popstate events (browser back/forward)
+        window.addEventListener('popstate', function () {
+            console.log('🔙 Browser navigation detected');
+            setTimeout(function () {
+                if (window.location.pathname.includes('/pos/reports')) {
+                    setDefaultDateRange();
+                }
+            }, 1000);
+        });
+
+        console.log('👀 Watching for route changes to /pos/reports');
+    }
+
     function init() {
         setTimeout(addPrintButtonsToHoldOrders, 500);
         setTimeout(addPrintButtonsToHoldOrders, 1500);
@@ -638,6 +715,13 @@
 
         // Save cashier name on page load
         setTimeout(saveCashierName, 500);
+
+        // Watch for route changes and set date range on reports page
+        watchForRouteChanges();
+
+        // Set default date range for reports page on initial load
+        setTimeout(setDefaultDateRange, 1000);
+        setTimeout(setDefaultDateRange, 2000);
 
         // Watch for Order Note input changes (auto-save)
         watchOrderNoteInput();
