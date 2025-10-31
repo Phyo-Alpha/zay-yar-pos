@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"X-Generator: babel-plugin-makepot\n"
+
+#: ../woo-point-of-sale/src/js/actions/cart/index.js:502
+msgid "Modify Weight"
+msgstr ""
+
+#: ../woo-point-of-sale/src/js/actions/cart/index.js:503
+msgid "Product Weight:"
+msgstr ""
+
+#: ../woo-point-of-sale/src/js/actions/cart/index.js:503
+msgid "Enter weight in"
+msgstr ""
+
+#: ../woo-point-of-sale/src/js/actions/cart/index.js:503
+msgid "(Max 2 decimal places)"
+msgstr ""
+
+#: ../woo-point-of-sale/src/js/actions/cart/index.js:563
+msgid "Please enter a valid weight."
+msgstr ""

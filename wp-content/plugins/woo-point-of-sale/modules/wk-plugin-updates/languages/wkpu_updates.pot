@@ -1,0 +1,144 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://webkul.uvdesk.com/en/customer/create-ticket/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-06-25T05:49:25+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.10.0\n"
+"language-team: LANGUAGE <EMAIL@ADDRESS>\n"
+"X-Domain: wkpu_updates\n"
+
+#: class-wkpu-envato-functions.php:135
+msgid "An valid API token is required."
+msgstr ""
+
+#: class-wkpu-envato-functions.php:168
+#: class-wkpu-envato-functions.php:172
+msgid "An unknown API error occurred."
+msgstr ""
+
+#. translators: %s current user id
+#: class-wkpu-envato-functions.php:429
+msgid "User in action: %s: "
+msgstr ""
+
+#: class-wkpu-updates-functions.php:353
+msgid "Webkul"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:388
+msgid "Connected."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:388
+msgid "Invalid token."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:389
+msgid "Token have some required permission missing."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:390
+msgid "Token have additional permissions."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:400
+msgid "Test API Connection"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:417
+msgid "Envato Token Settings"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:425
+msgid "Envato Token"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:464
+msgid "Invalid or empty token."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:473
+msgid "Please add the Envato token below to update the Envato plugins directly from the Plugin's page. It saves the effort of manually downloading the plugin from CodeCanyon and uploading it to the WordPress Plugin update page."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:474
+msgid "Follow the steps below to create a new token."
+msgstr ""
+
+#. translators: %s: Envato token link.
+#: class-wkpu-updates-functions.php:477
+msgid "Generate an Envato API Personal Token by %s."
+msgstr ""
+
+#. translators: %s: Envato token link.
+#: class-wkpu-updates-functions.php:477
+msgid "clicking this link"
+msgstr ""
+
+#. translators: %s: Envato token link.
+#: class-wkpu-updates-functions.php:478
+msgid "Name the token eg “WooCommerce Store”."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:479
+msgid "Ensure the following permissions are enabled:"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:481
+msgid "View and search Envato sites"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:482
+msgid "Download your purchased items"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:483
+msgid "List purchases you've made"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:486
+msgid "Copy the token into the box below."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:487
+msgid "Click the \"Save Changes\" button."
+msgstr ""
+
+#: class-wkpu-updates-functions.php:785
+msgid "See the complete blog"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:834
+msgid "See changelog for all versions"
+msgstr ""
+
+#: class-wkpu-updates-functions.php:888
+msgid "More information about "
+msgstr ""
+
+#: class-wkpu-updates-functions.php:888
+msgid "View Details"
+msgstr ""
+
+#. translators: %1$d: Completed count, %2$d: Pushed count.
+#: class-wkpu-updates-functions.php:964
+msgid "%1$d out of %2$d plugins' meta have been updated."
+msgstr ""
+
+#. translators: Interval.
+#. translators: %d: interval
+#: helper/class-wkpu-background-process.php:402
+#: helper/class-wkpu-updates-background-process.php:178
+msgid "Every %d minutes"
+msgstr ""
+
+#. translators: %1$d: Completed count, %2$d: Pushed count.
+#: helper/class-wkpu-updates-background-plugins.php:87
+msgid "%1$d out of %2$d plugins meta has been updated."
+msgstr ""

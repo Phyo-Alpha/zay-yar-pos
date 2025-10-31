@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpcs version="3.8.0">
+<file name="/home/users/sagar.sharma/www/html/mp/membership/wp-content/plugins/woo-point-of-sale/modules/wkwc-hpos/class-wp-pcc-licence-table.php" errors="0" warnings="2" fixable="0">
+    <warning line="145" column="29" source="WordPress.Security.NonceVerification.Recommended" severity="5" fixable="0">Processing form data without nonce verification.</warning>
+    <warning line="145" column="49" source="WordPress.Security.NonceVerification.Recommended" severity="5" fixable="0">Processing form data without nonce verification.</warning>
+</file>
+<file name="/home/users/sagar.sharma/www/html/mp/membership/wp-content/plugins/woo-point-of-sale/modules/wkwc-hpos/wkwc-hpos.php" errors="2" warnings="8" fixable="0">
+    <error line="165" column="94" source="WordPressVIPMinimum.Security.StaticStrreplace.StaticStrreplace" severity="5" fixable="0">This code pattern is often used to run a very dangerous shell programs on your server. The code in these files needs to be reviewed, and possibly cleaned.</error>
+    <warning line="209" column="13" source="WordPress.WP.EnqueuedResourceParameters.NotInFooter" severity="5" fixable="0">In footer ($in_footer) is not set explicitly wp_enqueue_script; It is recommended to load scripts in the footer. Please set this value to `true` to load it in the footer, or explicitly `false` if it should be loaded in the header.</warning>
+    <error line="233" column="47" source="WordPress.Security.NonceVerification.Missing" severity="5" fixable="0">Processing form data without nonce verification.</error>
+    <warning line="290" column="65" source="WordPress.Security.ValidatedSanitizedInput.InputNotSanitized" severity="10" fixable="0">Detected usage of a non-sanitized input variable: $_POST['moduleData']</warning>
+    <warning line="568" column="28" source="WordPress.PHP.StrictInArray.MissingTrueStrict" severity="3" fixable="0">Not using strict comparison for in_array; supply true for $strict argument.</warning>
+    <warning line="636" column="27" source="WordPress.Security.NonceVerification.Recommended" severity="5" fixable="0">Processing form data without nonce verification.</warning>
+    <warning line="644" column="36" source="WordPress.Security.NonceVerification.Recommended" severity="5" fixable="0">Processing form data without nonce verification.</warning>
+    <warning line="644" column="58" source="WordPress.PHP.StrictInArray.FoundNonStrictFalse" severity="5" fixable="0">Not using strict comparison for in_array; supply true for $strict argument.</warning>
+    <warning line="652" column="27" source="WordPress.Security.NonceVerification.Recommended" severity="5" fixable="0">Processing form data without nonce verification.</warning>
+    <warning line="657" column="21" source="WordPress.WP.EnqueuedResourceParameters.NotInFooter" severity="5" fixable="0">In footer ($in_footer) is not set explicitly wp_enqueue_script; It is recommended to load scripts in the footer. Please set this value to `true` to load it in the footer, or explicitly `false` if it should be loaded in the header.</warning>
+</file>
+</phpcs>
+

@@ -1,0 +1,3 @@
+[submodule "modules/wkwc-hpos"]
+	path = modules/wkwc-hpos
+	url = git@omega.io:woocommerce3.0-plugins/submodules/wkwc_hpos.git

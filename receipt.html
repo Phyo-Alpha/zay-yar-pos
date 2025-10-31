@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Order Receipt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        padding: 20px;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .title {
+        text-align: center;
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+      .logo {
+        width: 100px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+      }
+      .logo-container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        margin: 20px 0;
+      }
+      .info {
+        text-align: center;
+        margin-bottom: 20px;
+        padding: 15px;
+        background-color: #f8f9fa;
+        border-radius: 8px;
+      }
+      .info-row {
+        margin: 5px 0;
+        font-size: 14px;
+      }
+      .divider {
+        width: 100%;
+        border-bottom: 2px solid #dee2e6;
+        margin: 20px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+      }
+      th {
+        border-top: 3px dashed gray;
+        border-bottom: 3px dashed gray;
+        padding: 12px;
+        text-align: left;
+        font-weight: bold;
+      }
+      td {
+        padding: 10px 12px;
+        border-bottom: 1px solid #dee2e6;
+      }
+      tr:nth-child(even) {
+        background-color: #f8f9fa;
+      }
+      .summary {
+        margin-top: 20px;
+        padding: 15px;
+
+        border-radius: 8px;
+        text-align: right;
+      }
+      .footer {
+        text-align: center;
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 2px solid #dee2e6;
+        font-size: 12px;
+        color: #6c757d;
+      }
+      @media print {
+        body {
+          padding: 0;
+        }
+        .info {
+          background-color: #f0f0f0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p class="title">Order Receipt</p>
+    <div class="logo-container">
+      <img
+        src="https://s3-media0.fl.yelpcdn.com/bphoto/P2XAZy3Wxp3vuHzlgOA82w/348s.jpg"
+        class="logo"
+      />
+      <h2>Zayar Restaurant</h2>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="info">
+      <div class="info-row">
+        <strong>Date:</strong> ${new Date().toLocaleDateString()}
+      </div>
+      <div class="info-row">
+        <strong>Time:</strong> ${new Date().toLocaleTimeString()}
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="receipt-info">
+      <p><strong>Cashier</strong>: ${cashierName}</p>
+      <p class="note">${note}</p>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th style="text-align: center; width: 120px">Quantity</th>
+          <th style="text-align: right; width: 120px">Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${itemsHTML}
+      </tbody>
+    </table>
+
+    <div class="summary">
+      <p><strong>Total Items: ${totalQuantity}</strong></p>
+    </div>
+
+    <div class="footer">
+      <p><strong>Thank you for your business!</strong></p>
+      <p>Printed on: ${new Date().toLocaleString()}</p>
+    </div>
+  </body>
+</html>

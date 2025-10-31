@@ -1,0 +1,134 @@
+@import "@wkwcpos/src/stylesheets/abstracts/colors.scss";
+
+.wkpossrgw-whatsapp-message{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    background-color: $primary;
+	background-color: #25d366;
+	padding: 6px !important;
+    font-weight: 600;
+    color: #fff;
+	svg{
+		path{
+			fill: #fff;
+		}
+	}
+}
+.modal {
+  font-size: 12px;
+  background-color: $fixed;
+	.header {
+		color:$text-color;
+		width: 100%;
+		border-bottom: 1px solid gray;
+		font-size: 18px;
+		text-align: center;
+		padding: 15px 5px;
+		background-color: $secondary;
+	}
+	.content {
+		width: 100%;
+		padding: 10px 15px;
+		background-color: $primary;
+	}
+	.actions {
+		width: 100%;
+		padding: 10px 5px;
+		margin: auto;
+		text-align: center;
+	}
+	.close {
+		cursor: pointer;
+		position: absolute;
+		display: block;
+		padding: 2px 5px;
+		line-height: 20px;
+		right: -10px;
+		top: -10px;
+		font-size: 24px;
+		background: $secondary;
+		border-radius: 18px;
+		border: 1px solid #cfcece;
+	}
+}
+.wkpossrgw-whatsapp-form{
+	font-size: 16px;
+	color: rgb(138, 138, 138);
+
+	.form-group{
+		display: flex;
+		width: 100%;
+		margin-bottom: 20px;;
+		.form-input-label{
+			float: left;
+			width: 30%;
+			text-align: left;
+			margin: auto;
+		}
+		.form-input{
+			float: left;
+			width: 70%;
+			background-color: $secondary;
+			border-radius: $border-radius;
+			input, textarea{
+				border-radius: 0.35em;
+				min-height: 48px;
+				border-radius: $border-radius;
+				border: 1px solid #ddd;
+				&:disabled{
+				background-color: $secondary;
+			}
+			}
+			select{
+				width: 100%;
+				padding: 10px 15px;
+				border: 1px solid #ddd;
+				min-height: 48px;
+			}
+			section{
+				border: 1px solid #ddd;
+				min-height: 48px;
+				border-radius: $border-radius;
+			}
+
+		}
+		.form-submit{
+			text-align: center;
+			width: 100%;
+			button{
+				border-radius: 8px;
+				font-weight: 600;
+			}
+		}
+	}
+}
+
+@keyframes anvil {
+  0% {
+    transform: scale(1) translateY(0px);
+    opacity: 0;
+    box-shadow: 0 0 0 rgba(241, 241, 241, 0);
+  }
+  1% {
+    transform: scale(0.96) translateY(10px);
+    opacity: 0;
+    box-shadow: 0 0 0 rgba(241, 241, 241, 0);
+  }
+  100% {
+    transform: scale(1) translateY(0px);
+    opacity: 1;
+    box-shadow: 0 0 500px rgba(241, 241, 241, 0);
+  }
+}
+.popup-content {
+  -webkit-animation: anvil 0.3s cubic-bezier(0.38, 0.1, 0.36, 0.9) forwards;
+  padding: 0!important;
+  border:none!important;
+  max-width: 600px;
+  width: 100%!important;
+}
+.popup-overlay
+{
+	padding: 15px!important;
+}

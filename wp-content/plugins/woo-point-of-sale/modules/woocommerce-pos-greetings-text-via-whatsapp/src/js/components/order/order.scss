@@ -1,0 +1,18 @@
+@import "@wkwcpos/src/stylesheets/abstracts/colors.scss";
+.wkpossrgw-whatsapp-order-invoice{
+	display: block;
+    margin: 8px auto;
+    background-color: var(--secondary-accent);
+    font-weight: 600;
+    border-radius: 8px;
+    color: #fff;
+    width: 100%;
+    padding: 8px;
+	img{
+		margin: auto!important;
+		padding: 0!important;
+		width: 25px!important;
+		height: 25px!important;
+		border: none!important;
+	}
+}

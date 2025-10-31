@@ -1,0 +1,18 @@
+2025-10-23T12:53:36+00:00 INFO User in action: 1:  Identifier: wkwc_pu_updates_1_wkwc_pu_updates Is Running:  Clean background process: 
+2025-10-23T12:53:36+00:00 INFO User in action: 1: Pushing item: 21254976 to background processing
+2025-10-23T12:53:37+00:00 INFO User in action: 1: Background update task started for item id: 21254976
+2025-10-23T12:53:37+00:00 INFO User in action: 1: 1 out of 0 plugins meta has been updated.
+2025-10-23T12:53:37+00:00 INFO User in action: 1: Background Process Completed. All 0 items meta updated. Updated plugins ids are: Array
+(
+    [0] => 21254976
+)
+2025-10-23T12:53:37+00:00 INFO User in action: 1: Dispatching 1 items for update are: Array
+(
+    [0] => 21254976
+)
+2025-10-23T12:54:18+00:00 INFO User in action: 1:  Identifier: wkwc_pu_updates_1_wkwc_pu_updates Is Running:  Clean background process: 
+2025-10-23T12:54:19+00:00 INFO User in action: 1: Dispatching 1 items for update are: Array
+(
+    [0] => 21254976
+)
+2025-10-23T16:24:25+00:00 INFO User in action: 0: Authorization token status: success Token: 

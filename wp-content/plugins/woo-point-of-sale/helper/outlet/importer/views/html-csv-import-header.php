@@ -1,0 +1,13 @@
+<?php
+/**
+ * Admin View: Header
+ *
+ * @package WooCommerce\Admin\Importers
+ */
+
+defined( 'ABSPATH' ) || exit(); // Exit if accessed directly.
+?>
+<div class="wrap woocommerce">
+	<h1><?php esc_html_e( 'Import Outlets', 'wc_pos' ); ?></h1>
+
+	<div class="woocommerce-progress-form-wrapper">

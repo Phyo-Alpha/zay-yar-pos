@@ -1,0 +1,6 @@
+{
+    "require": {
+        "twilio/sdk": "^6.15",
+        "guzzlehttp/guzzle": "^7.2"
+    }
+}
